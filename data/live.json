@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T02:04:03.140Z",
+  "generatedAt": "2026-12-02T02:29:24.320Z",
   "sites": [
     {
       "id": "artbloom",
-      "checkedAt": "2026-12-01T02:02:59.438Z",
+      "checkedAt": "2026-12-02T02:28:44.039Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 791,
+      "latencyMs": 772,
       "error": null,
       "systemName": null,
       "version": null,
@@ -30,7 +30,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 740,
+        "ms": 738,
         "attempts": 1,
         "url": "https://api.artbloom.tech/signup?ref=PCTM2VCGUI"
       },
@@ -43,9 +43,9 @@
     },
     {
       "id": "agentrouter",
-      "checkedAt": "2026-12-01T02:03:04.846Z",
+      "checkedAt": "2026-12-02T02:28:49.654Z",
       "online": true,
-      "latencyMs": 260,
+      "latencyMs": 306,
       "error": "invalid json",
       "systemName": "Agent Router",
       "version": "init-20260918-cbda758f",
@@ -173,7 +173,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1097,
+        "ms": 1111,
         "attempts": 1,
         "url": "https://agentrouter.org/register?aff=szt3"
       },
@@ -204,10 +204,10 @@
     },
     {
       "id": "docode",
-      "checkedAt": "2026-12-01T02:03:00.533Z",
+      "checkedAt": "2026-12-02T02:28:47.701Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1674,
+      "latencyMs": 4173,
       "error": null,
       "systemName": "DoCode",
       "version": "",
@@ -259,7 +259,7 @@
       "signup": {
         "status": 0,
         "ok": false,
-        "ms": 208,
+        "ms": 143,
         "error": "fetch failed",
         "attempts": 3,
         "url": "https://ai.docode.life/register?aff=zMRe"
@@ -278,10 +278,10 @@
     },
     {
       "id": "justdowork",
-      "checkedAt": "2026-12-01T02:04:03.139Z",
-      "online": false,
-      "latencyMs": 20000,
-      "error": "timeout",
+      "checkedAt": "2026-12-02T02:29:24.319Z",
+      "online": true,
+      "latencyMs": 19501,
+      "error": null,
       "systemName": "JustDoWork",
       "version": "v1.0.0-rc.23",
       "registerOpen": true,
@@ -306,34 +306,25 @@
       "signup": {
         "status": 522,
         "ok": false,
-        "ms": 19924,
+        "ms": 19340,
         "attempts": 2,
         "url": "https://api.justwoker.icu/sign-up?aff=VTrz"
       },
       "mirrors": [],
-      "apiOk": false,
+      "apiOk": true,
       "pricingOk": false,
-      "dataStale": true,
-      "staleFrom": "2026-11-29T07:28:17.403Z",
-      "staleFields": [
-        "systemName",
-        "version",
-        "registerOpen",
-        "passwordRegister",
-        "checkinEnabled",
-        "loginMethods",
-        "githubMinAccountAgeDays",
-        "quotaPerUnit"
-      ],
+      "dataStale": false,
+      "staleFrom": null,
+      "staleFields": [],
       "services": [],
       "probeBlocked": false
     },
     {
       "id": "mirasim",
-      "checkedAt": "2026-12-01T02:02:59.253Z",
+      "checkedAt": "2026-12-02T02:28:44.109Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 552,
+      "latencyMs": 791,
       "error": null,
       "systemName": null,
       "version": null,
@@ -357,7 +348,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 553,
+        "ms": 792,
         "attempts": 1,
         "url": "https://mirasim.ai/pricing"
       },
@@ -370,10 +361,10 @@
     },
     {
       "id": "flushapi",
-      "checkedAt": "2026-12-01T02:02:59.987Z",
+      "checkedAt": "2026-12-02T02:28:44.498Z",
       "apiOk": true,
       "pricingOk": true,
-      "latencyMs": 1260,
+      "latencyMs": 1162,
       "error": null,
       "systemName": "FlushAPI",
       "version": "",
@@ -416,8 +407,8 @@
           "inputPerMTok": 5,
           "outputPerMTok": 25,
           "groups": [
-            "Super",
-            "default"
+            "default",
+            "Super"
           ],
           "protocols": [
             "anthropic",
@@ -479,8 +470,8 @@
           "inputPerMTok": 4,
           "outputPerMTok": 20,
           "groups": [
-            "Super",
-            "default"
+            "default",
+            "Super"
           ],
           "protocols": [
             "openai"
@@ -510,7 +501,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1252,
+        "ms": 1146,
         "attempts": 1,
         "url": "https://flushapi.fun/sign-up?aff=WBF3"
       },
@@ -523,10 +514,10 @@
     },
     {
       "id": "kktoken",
-      "checkedAt": "2026-12-01T02:02:59.860Z",
+      "checkedAt": "2026-12-02T02:28:44.823Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1155,
+      "latencyMs": 1500,
       "error": null,
       "systemName": "KKtoken AI",
       "version": "v1.0.0-rc.25",
@@ -553,7 +544,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1145,
+        "ms": 1492,
         "attempts": 1,
         "url": "https://kktoken.cc/sign-up?aff=MzG9"
       },
@@ -566,10 +557,10 @@
     },
     {
       "id": "matrix",
-      "checkedAt": "2026-12-01T02:03:00.360Z",
+      "checkedAt": "2026-12-02T02:28:45.152Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1655,
+      "latencyMs": 1828,
       "error": null,
       "systemName": null,
       "version": null,
@@ -593,7 +584,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1721,
+        "ms": 1883,
         "attempts": 1,
         "url": "https://matrix.mzsjai.com/login?redirect=%2Fapp%2Fgrowth%3FinviteCode%3DMXMRFO52KD2_"
       },
@@ -606,10 +597,10 @@
     },
     {
       "id": "anyrouter",
-      "checkedAt": "2026-12-01T02:03:05.645Z",
+      "checkedAt": "2026-12-02T02:28:50.424Z",
       "apiOk": false,
       "pricingOk": false,
-      "latencyMs": 155,
+      "latencyMs": 184,
       "error": "invalid json",
       "systemName": null,
       "version": null,
@@ -633,7 +624,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 2113,
+        "ms": 2215,
         "attempts": 1,
         "url": "https://anyrouter.top/register?aff=Z24N"
       },
@@ -646,10 +637,10 @@
     },
     {
       "id": "cheapcodex",
-      "checkedAt": "2026-12-01T02:03:00.528Z",
+      "checkedAt": "2026-12-02T02:28:45.217Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 1822,
+      "latencyMs": 1892,
       "error": null,
       "systemName": null,
       "version": null,
@@ -673,7 +664,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 1826,
+        "ms": 1896,
         "attempts": 1,
         "url": "https://api.cheapcodex.online/register?aff=U7SSQZSDB36S"
       },
@@ -686,10 +677,10 @@
     },
     {
       "id": "nofx",
-      "checkedAt": "2026-12-01T02:03:01.340Z",
+      "checkedAt": "2026-12-02T02:28:45.708Z",
       "apiOk": true,
       "pricingOk": false,
-      "latencyMs": 2633,
+      "latencyMs": 2382,
       "error": null,
       "systemName": null,
       "version": null,
@@ -713,7 +704,7 @@
       "signup": {
         "status": 200,
         "ok": true,
-        "ms": 3199,
+        "ms": 2219,
         "attempts": 1,
         "url": "https://nofx.one/zh-CN/sign-in?ref=J369GHY4"
       },

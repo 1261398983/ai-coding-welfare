@@ -15,16 +15,16 @@ Gateways comunitários, créditos de API gratuitos e planos econômicos para Cla
 
 Guia traduzido dos serviços listados. Valores, IDs de modelos, preços e links de indicação são gerados a partir dos mesmos dados da edição chinesa. Comparações detalhadas, histórico, documentação dos provedores e algumas interfaces continuam em chinês.
 
-**Dados atualizados em:** 2026-12-10 03:01 UTC
+**Dados atualizados em:** 2026-12-10 22:44 UTC
 
 ## Visão geral
 
 | Serviço | Status | Créditos no primeiro dia / plano | Créditos diários | Cadastro |
 | --- | --- | --- | --- | --- |
-| **ArtBloom** | Acessível | **$100** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://api.artbloom.tech/signup?ref=PCTM2VCGUI) |
+| **ArtBloom** | Falha na verificação | **$100** | Não divulgado publicamente | [Abrir serviço / cadastrar](https://api.artbloom.tech/signup?ref=PCTM2VCGUI) |
 | **AgentRouter** | Acessível | **$175** | $25/dia · Check-in diário | [Abrir serviço / cadastrar](https://agentrouter.org/register?aff=szt3) |
 | **DoCode** | Acessível | **300 unidades internas (não USD)** | Sem check-in | [Abrir serviço / cadastrar](https://ai.docode.life/register?aff=zMRe) |
-| **JustDoWork** | Acessível | **≈$92** | ≈$22/dia · Check-in diário | [Abrir serviço / cadastrar](https://api.justwoker.icu/sign-up?aff=VTrz) |
+| **JustDoWork** | Falha na verificação | **≈$92** | ≈$22/dia · Check-in diário | [Abrir serviço / cadastrar](https://api.justwoker.icu/sign-up?aff=VTrz) |
 | **Mirasim** | Acessível | **Go · $1/mês** | Estimativas por janela de 5 horas | [Abrir serviço / cadastrar](https://mirasim.ai/r/go-kx9cd5) |
 | **FlushAPI** | Acessível | **$22.5** | Check-in ativo; valor não divulgado | [Abrir serviço / cadastrar](https://flushapi.fun/sign-up?aff=WBF3) |
 | **KKtoken AI** | Acessível | **$120** | $20/dia · Check-in diário | [Abrir serviço / cadastrar](https://kktoken.cc/sign-up?aff=MzG9) |
@@ -55,8 +55,8 @@ Serviço de API compatível com OpenAI que oferece US$ 100 em créditos no prime
 - **Créditos no primeiro dia / plano**: $100
 - **Cadastro**: $100
 - **Créditos diários**: Não divulgado publicamente
-- **Status**: Acessível
-- **Dados atualizados em**: 2026-12-10 03:00 UTC
+- **Status**: Falha na verificação
+- **Dados atualizados em**: 2026-12-10 22:43 UTC
 
 
 ### Requisitos de cadastro
@@ -138,7 +138,7 @@ Gateway New API com Claude e GPT; os bônus usam unidades internas, não dólare
 - **Bônus de indicação**: 250 unidades internas (não USD)
 - **Créditos diários**: Sem check-in
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-10 03:00 UTC
+- **Dados atualizados em**: 2026-12-10 22:43 UTC
 
 
 ### Requisitos de cadastro
@@ -172,11 +172,12 @@ Gateway New API com login GitHub, check-ins diários e interfaces de imagens e t
 
 [Abrir serviço / cadastrar](https://api.justwoker.icu/sign-up?aff=VTrz) · [Detalhes](https://1261398983.github.io/ai-coding-welfare/pt-BR/sites/justdowork/)
 
+> Dados em cache: a última verificação não obteve dados novos. Último registro bem-sucedido: 2026-12-10 03:00 UTC.
 
 - **Créditos no primeiro dia / plano**: ≈$92
 - **Cadastro**: $70
 - **Créditos diários**: ≈$22/dia · Check-in diário
-- **Status**: Acessível
+- **Status**: Falha na verificação
 - **Cadastro**: Cadastro apenas por OAuth: GitHub
 - **Dados atualizados em**: 2026-12-10 03:00 UTC
 
@@ -213,7 +214,7 @@ Ambiente multiagente com plano Go pago; conectar suas próprias contas ou chaves
 
 - **Créditos no primeiro dia / plano**: Go · $1/mês
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-10 03:00 UTC
+- **Dados atualizados em**: 2026-12-10 22:43 UTC
 
 > Estimativas por janela de 5 horas
 > Kimi K3: ≈130 requisições
@@ -258,7 +259,7 @@ Gateway New API com cadastro GitHub, preços públicos e saldos default / Super 
 - **Créditos diários**: Check-in ativo; valor não divulgado
 - **Status**: Acessível
 - **Cadastro**: Cadastro apenas por OAuth: GitHub
-- **Dados atualizados em**: 2026-12-10 03:00 UTC
+- **Dados atualizados em**: 2026-12-10 22:43 UTC
 
 
 ### Requisitos de cadastro
@@ -305,7 +306,7 @@ Gateway New API com créditos de indicação, check-ins diários e cobrança por
 - **Créditos diários**: $20/dia · Check-in diário
 - **Status**: Acessível
 - **Cadastro**: Cadastro apenas por OAuth: GitHub
-- **Dados atualizados em**: 2026-12-10 03:00 UTC
+- **Dados atualizados em**: 2026-12-10 22:43 UTC
 
 
 ### Requisitos de cadastro
@@ -342,7 +343,7 @@ Gateway compatível com OpenAI e loja de apps com pontos internos, indicações 
 - **Bônus de indicação**: 600 pontos
 - **Créditos diários**: Não divulgado publicamente
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-10 03:00 UTC
+- **Dados atualizados em**: 2026-12-10 22:43 UTC
 
 
 ### Requisitos de cadastro
@@ -379,7 +380,7 @@ Gateway New API com bônus de cadastro/indicação, check-ins diários e rotas A
 - **Bônus de indicação**: $50
 - **Créditos diários**: $25/dia · Check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-10 03:00 UTC
+- **Dados atualizados em**: 2026-12-10 22:43 UTC
 
 
 ### Requisitos de cadastro
@@ -415,7 +416,7 @@ Gateway de IA com créditos de indicação, check-ins e rotas OpenAI, Anthropic 
 - **Bônus de indicação**: $20
 - **Créditos diários**: $20/dia · Check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-10 03:00 UTC
+- **Dados atualizados em**: 2026-12-10 22:43 UTC
 
 
 ### Requisitos de cadastro
@@ -451,7 +452,7 @@ Pontos de API por tarefas, login sem senha, check-in no Discord e indicações; 
 - **Bônus de indicação**: 10 pontos
 - **Créditos diários**: 5 pontos/dia · Check-in diário
 - **Status**: Acessível
-- **Dados atualizados em**: 2026-12-10 03:00 UTC
+- **Dados atualizados em**: 2026-12-10 22:43 UTC
 
 
 ### Requisitos de cadastro

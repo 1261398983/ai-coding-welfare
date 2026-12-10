@@ -8,6 +8,8 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 ## 2026-12-10
 
+- 🔴 ArtBloom 探测不到了：注册页与公开接口都没响应 <sub>22:44 UTC</sub>
+- 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应 <sub>22:44 UTC</sub>
 - 🟢 JustDoWork 恢复在线 <sub>03:01 UTC</sub>
 
 ## 2026-12-08

@@ -8,6 +8,8 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 ## 2026-12-16
 
+- 📢 DoCode 发了公告：deepseek-v4.1-flash-1214 在国模之光分组 已上架 <sub>21:04 UTC</sub>
+- 🟢 JustDoWork 恢复在线 <sub>21:04 UTC</sub>
 - 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应 <sub>08:34 UTC</sub>
 
 ## 2026-12-15

@@ -5,8 +5,16 @@
   <link rel="self" href="https://1261398983.github.io/ai-coding-welfare/feed.xml"/>
   <link href="https://1261398983.github.io/ai-coding-welfare/"/>
   <id>https://1261398983.github.io/ai-coding-welfare/</id>
-  <updated>2026-12-16T21:04:59.627Z</updated>
+  <updated>2026-12-17T05:53:04.484Z</updated>
   <author><name>AI Coding 福利站导航</name></author>
+  <entry>
+    <title>2026-12-17 · 1 项变动</title>
+    <link href="https://1261398983.github.io/ai-coding-welfare/changelog/#2026-12-17"/>
+    <id>tag:1261398983.github.io,2026-12-17:changelog</id>
+    <updated>2026-12-17T05:53:04.484Z</updated>
+    <summary>JustDoWork 探测不到了：注册页与公开接口都没响应</summary>
+    <content type="html">&lt;ul&gt;&lt;li&gt;🔴 JustDoWork 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>2026-12-16 · 3 项变动</title>
     <link href="https://1261398983.github.io/ai-coding-welfare/changelog/#2026-12-16"/>
@@ -318,13 +326,5 @@
     <updated>2026-09-21T12:51:53.928Z</updated>
     <summary>DoCode 发了公告：gptpro+分组即将下线，请及时切换至其他分组，推荐gpt不降智分组！！！</summary>
     <content type="html">&lt;ul&gt;&lt;li&gt;📢 DoCode 发了公告：gptpro+分组即将下线，请及时切换至其他分组，推荐gpt不降智分组！！！&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>2026-09-20 · 4 项变动</title>
-    <link href="https://1261398983.github.io/ai-coding-welfare/changelog/#2026-09-20"/>
-    <id>tag:1261398983.github.io,2026-09-20:changelog</id>
-    <updated>2026-09-20T20:51:43.605Z</updated>
-    <summary>GoRouter 探测不到了：注册页与公开接口都没响应（另有 3 项变动）</summary>
-    <content type="html">&lt;ul&gt;&lt;li&gt;🔴 GoRouter 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🟢 GoRouter 恢复在线&lt;/li&gt;&lt;li&gt;🔴 TaBiAI 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;li&gt;🔴 GoRouter 探测不到了：注册页与公开接口都没响应&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>

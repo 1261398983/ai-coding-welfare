@@ -8,6 +8,7 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 ## 2026-12-22
 
+- 📢 DoCode 发了公告：🎉claude最新模型：claude-sonnet-5-6和claude-opus-5-6模型已上架站点，价格同对应 5.5 模型 📌 更新方式： 在终端输入 claude update，完成后重启终端即可生效。 <sub>14:00 UTC</sub>
 - 🟢 JustDoWork 恢复在线 <sub>00:36 UTC</sub>
 
 ## 2026-12-19

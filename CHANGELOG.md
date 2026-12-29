@@ -8,6 +8,7 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 ## 2026-12-29
 
+- 🟢 AnyRouter 恢复在线 <sub>19:57 UTC</sub>
 - 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应 <sub>07:07 UTC</sub>
 - 🔴 AnyRouter 探测不到了：注册页与公开接口都没响应 <sub>07:07 UTC</sub>
 

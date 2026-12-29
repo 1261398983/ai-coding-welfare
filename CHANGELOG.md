@@ -6,6 +6,11 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-29
+
+- 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应 <sub>07:07 UTC</sub>
+- 🔴 AnyRouter 探测不到了：注册页与公开接口都没响应 <sub>07:07 UTC</sub>
+
 ## 2026-12-28
 
 - 🟢 JustDoWork 恢复在线 <sub>22:28 UTC</sub>
@@ -315,14 +320,5 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 - 🟢 KKtoken AI 恢复在线 <sub>21:03 UTC</sub>
 - 🔴 KKtoken AI 探测不到了：注册页与公开接口都没响应 <sub>16:28 UTC</sub>
 - 🔴 RawChat 公益站 探测不到了：注册页与公开接口都没响应 <sub>16:28 UTC</sub>
-
-## 2026-09-01
-
-- ➖ TaBiAI 下线模型：claude-opus-4-8、claude-opus-4-8-thinking <sub>16:41 UTC</sub>
-- 🆕 新收录 CheapCodex：邀请再加 $20，每日签到 $20 <sub>14:01 UTC</sub>
-- 🆕 新收录 NOFX：邀请再加 10 积分，每日签到 $5 <sub>14:01 UTC</sub>
-- 🆕 新收录 AnyRouter：注册送 $75，邀请再加 $50，每日签到 $25 <sub>13:26 UTC</sub>
-- ➖ GoRouter 下线模型：claude-opus-4-8、claude-opus-4-8-thinking <sub>12:54 UTC</sub>
-- 🆕 新收录 KKtoken AI：注册送 $75，邀请再加 $25，每日签到 $20 <sub>12:54 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->

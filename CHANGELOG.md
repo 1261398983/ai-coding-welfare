@@ -6,6 +6,10 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2026-12-30
+
+- 🟢 JustDoWork 恢复在线 <sub>19:31 UTC</sub>
+
 ## 2026-12-29
 
 - 🟢 AnyRouter 恢复在线 <sub>19:57 UTC</sub>
@@ -315,11 +319,5 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 - 🏷️ TaBiAI claude-opus-5 价格 $0.8 / 次 → $0.35 / 次 <sub>20:47 UTC</sub>
 - 🏷️ TaBiAI claude-opus-5-thinking 价格 $0.8 / 次 → $0.4 / 次 <sub>20:47 UTC</sub>
-
-## 2026-09-03
-
-- 🟢 KKtoken AI 恢复在线 <sub>21:03 UTC</sub>
-- 🔴 KKtoken AI 探测不到了：注册页与公开接口都没响应 <sub>16:28 UTC</sub>
-- 🔴 RawChat 公益站 探测不到了：注册页与公开接口都没响应 <sub>16:28 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->

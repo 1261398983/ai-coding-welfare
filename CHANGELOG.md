@@ -8,6 +8,7 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 ## 2027-01-01
 
+- 🟢 JustDoWork 恢复在线 <sub>19:52 UTC</sub>
 - 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应 <sub>06:54 UTC</sub>
 - 🟢 CheapCodex 恢复在线 <sub>06:54 UTC</sub>
 

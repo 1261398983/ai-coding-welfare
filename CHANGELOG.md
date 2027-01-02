@@ -6,6 +6,10 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2027-01-02
+
+- 🔴 JustDoWork 探测不到了：注册页与公开接口都没响应 <sub>13:47 UTC</sub>
+
 ## 2027-01-01
 
 - 🟢 JustDoWork 恢复在线 <sub>19:52 UTC</sub>
@@ -315,10 +319,5 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 - 🏷️ AgentRouter glm-5.3 价格 $3 入 / $12 出（每 1M） → $5 入 / $25 出（每 1M） <sub>01:49 UTC</sub>
 - 📢 AgentRouter 发了公告：为保障服务长期运行，Claude 和 GPT 模型已调整为限量供应，每日分批次发放，用完即止。目前暂定每日两批：北京时间 07:00 和 19:00（UTC 23:00 和 11:00），后续可能调整。 额度用完后会报错“402 Budget pool quota has bee <sub>01:49 UTC</sub>
 - 🆕 新收录 DoCode：注册送 50 站内刀，邀请再加 250 站内刀 <sub>01:49 UTC</sub>
-
-## 2026-09-08
-
-- 🟢 CheapCodex 恢复在线 <sub>11:22 UTC</sub>
-- 🔴 CheapCodex 探测不到了：注册页与公开接口都没响应 <sub>04:39 UTC</sub>
 
 <!-- 本文件由 scripts/history.mjs 自动生成，请勿手改 -->
